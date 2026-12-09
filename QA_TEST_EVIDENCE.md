@@ -1,8 +1,8 @@
 # Software QA & Validation — Public Evidence Portfolio
 
-**Rolaand Jayz** | [GitHub profile](https://github.com/Rolaand-Jayz)
+**Rolaand-Jayz** | [GitHub profile](https://github.com/Rolaand-Jayz)
 
-This is an index of **independent engineering and test work**, not a claim of salaried QA employment. It links to public technical evidence and includes a clearly marked *illustrative test case* derived from an existing software contract.
+This is an index of **independent engineering and test work** done with AI coding agents under my direction (I set the requirements, run the tests and decide what is accepted), not a claim of salaried QA employment or hand-written code. It links to public technical evidence and includes a clearly marked *illustrative test case* derived from an existing software contract.
 
 ## Case study 1 — A false-positive quality gate
 
@@ -44,9 +44,9 @@ This is an index of **independent engineering and test work**, not a claim of sa
 
 **Focus:** Investigating a GPU execution bottleneck, changing launch geometry, and comparing a specific isolated workload against an identified preceding baseline.
 
-**Observed:** Public documentation reports an approximately 11.80 ms to 8.31 ms result for a specified FP16 gfx1100 workload. This is **workload-specific**, not proof of an across-the-board 30% application speedup.
+**Observed:** Public documentation reports an approximately 11.80 ms to 8.31 ms result (about 30%) for one specified FP16 gfx1100 workload, measured against the preceding patch in the series. This is **workload-specific**, not proof of an across-the-board application speedup.
 
-**Review artifacts:** Four [submitted MiGraphX PRs](https://github.com/ROCm/AMDMIGraphX/pulls?q=author%3ARolaand-Jayz), documented benchmarking caveats, and [AMD-VE validation documentation](https://github.com/Rolaand-Jayz/AMD-VE/blob/main/docs/VALIDATION_AND_EVIDENCE.md). Submission is not the same as merging.
+**Review artifacts:** Four [MiGraphX PRs submitted upstream](https://github.com/ROCm/AMDMIGraphX/pulls?q=author%3ARolaand-Jayz) (#4707 to #4710; all open and unmerged as of 2026-12-09), documented benchmarking caveats, and [AMD-VE validation documentation](https://github.com/Rolaand-Jayz/AMD-VE/blob/main/docs/VALIDATION_AND_EVIDENCE.md). Submission is not the same as merging.
 
 ## Illustrative manual test case — preserving source cadence
 
